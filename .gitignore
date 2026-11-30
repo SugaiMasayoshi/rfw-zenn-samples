@@ -1,0 +1,15 @@
+.dart_tool/
+build/
+.idea/
+*.iml
+.flutter-plugins-dependencies
+pubspec.lock
+
+# flutter create . で生成されるプラットフォーム用フォルダ
+android/
+ios/
+linux/
+macos/
+web/
+windows/
+.metadata
