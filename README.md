@@ -1,6 +1,6 @@
 # rfw-zenn-samples
 
-Zenn の記事「rfw入門」シリーズのサンプルコードです。
+Zenn の記事「rfw入門」のサンプルコードです。
 rfw は Flutter チームが公式に提供している Remote Flutter Widgets パッケージです。
 
 | フォルダ | 内容 |
